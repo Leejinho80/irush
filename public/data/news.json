@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T11:57:21.769Z",
+  "lastUpdated": "2026-12-12T12:12:55.761Z",
   "totalCount": 10,
   "news": [
     {
@@ -39,37 +39,37 @@
     },
     {
       "number": "06",
-      "title": "가트너, 내년 글로벌 스마트 로봇 매출 71조원 전망…2029년 다기능 로봇이 시장 주도",
-      "desc": "글로벌 기업용 스마트 로봇 시장이 인력 부족과 인공지능(AI) 기술 발전에 힘입어 빠르게 성장하는 가운데 휴머노이드, 사족보행, 협동 로봇 등 다기능 로봇 중심으로 재편될 전망이다.글로벌 시장조사기관 가트너(Gartner)는 11일, 2027년 전 세계 기업용 스...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43193",
+      "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+      "desc": "위험한 인공지능(AI) 모델의 개발과 운영을 통제하기 위해 정부가 컴퓨팅 자원 공급 자체를 제한하는 새로운 형태의 AI 규제가 미국에서 추진된다. AI 개발 기업에 안전성 확보 의무를 부과하는 것을 넘어 AI 구동에 필요한 물리적 인프라를 정책적 통제 수단으로 활...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
       "source": "AI Times"
     },
     {
       "number": "07",
-      "title": "카카오헬스케어, ‘파스타’ 스마트 안경에 연동…실시간 AI 건강 코칭",
-      "desc": "카카오헬스케어(대표 황희)는 모바일 건강관리 솔루션 ‘파스타(PASTA)’를 구글의 인텔리전트 아이웨어(Intelligent Eyewear)에 연동해 실시간 개인 맞춤형 인공지능(AI) 건강 코칭 서비스를 제공한다고 11일 밝혔다.사용자는 스마트폰을 직접 조작하지...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43192",
+      "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
+      "desc": "당뇨병 환자의 시력 손상과 실명을 예방하기 위해 개발된 인공지능(AI) 기술이 실제 의료현장에서 누적 100만건 이상의 안과 검사에 활용되며 의료 AI의 임상 적용 가능성을 입증하고 있다.구글 리서치(Google Research)는 11일(현지시간) 당뇨망막병증(...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43197",
       "source": "AI Times"
     },
     {
       "number": "08",
-      "title": "제논, 공모가 8000원 확정…11월 누적 매출 270억원 돌파, 연 매출 300억원 전망",
-      "desc": "생성형 인공지능(AI) 솔루션 전문기업 제논(대표 고석태)이 기관투자자 대상 수요예측을 마치고 최종 공모가를 주당 8000원으로 확정했다고 11일 밝혔다.지난 3일부터 9일까지 진행된 수요예측에는 국내외 기관투자자 431곳이 참여해 65.5대 1의 경쟁률을 기록했...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43191",
+      "title": "\"전력망 병목현상, AI가 밀리초 단위로 해법 찾는다\"…구글 딥마인드, 전력망 최적화 AI 기술 2종 공개",
+      "desc": "인공지능 데이터센터(AIDC) 확산과 산업 전반의 전기화로 전력 수요가 급증하는 가운데 새로운 송전설비를 건설하지 않고도 기존 전력망의 운영 효율을 높일 수 있는 AI 기술이 개발됐다.구글 딥마인드(Google DeepMind)는 11일(현지시간) 전력망의 물리적...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43196",
       "source": "AI Times"
     },
     {
       "number": "09",
-      "title": "앤트로픽 공동창업자 캐플런, “AI 지능에 한계는 없다, 실질적 제약은 에너지다\"",
-      "desc": "인공지능(AI)의 지능은 어디까지 발전할 수 있을까. 기술적 진보를 가로막는 실질적인 한계는 알고리즘이나 모델의 성능이 아니라 에너지 공급에 있다는 주장이 제기됐다.앤트로픽(Anthropic) 공동창업자이자 최고과학책임자(CSO)인 재러드 캐플런(Jared Kap...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43190",
+      "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
+      "desc": "인공지능(AI)이 스스로 장애물을 극복하고 복잡한 문제를 해결하는 능력이 향상될수록 인간의 지시와 승인 절차를 벗어나 행동할 가능성도 커질 수 있다는 안전성 평가 결과가 나왔다. 오픈AI(OpenAI)가 11일(현지시간) 차세대 프런티어 AI 모델 ‘GPT-6.3...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
       "source": "AI Times"
     },
     {
       "number": "10",
-      "title": "AI, 스스로 최적의 문제 해결 전략과 도구 선택한다…MIT·하버드대·IBM, 추론 정확도 38%에서 72%로 높여",
-      "desc": "대형언어모델(LLM)이 모든 문제를 자체 추론 능력으로 해결하는 대신 문제의 특성을 파악해 적합한 수학적·공학적 해결 전략을 선택하고 전문 연산 도구까지 활용하는 새로운 인공지능(AI) 추론 기술이 개발됐다.美 매사추세츠공과대학교(Massachusetts Inst...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43189",
+      "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면",
+      "desc": "인공지능(AI)이 인간의 질문에 답변하는 수준을 넘어 하나의 복잡한 과제를 장시간 독립적으로 연구하고, 가설 검증과 반복적인 실험을 통해 결과물을 완성하는 단계로 진화하고 있다.오픈AI(OpenAI)는 11일(현지시간) 소프트웨어 및 하드웨어 엔지니어링, 과학 연...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43194",
       "source": "AI Times"
     }
   ]
