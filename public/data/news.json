@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T12:12:55.761Z",
+  "lastUpdated": "2026-12-13T09:55:49.276Z",
   "totalCount": 10,
   "news": [
     {
@@ -39,37 +39,37 @@
     },
     {
       "number": "06",
-      "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
-      "desc": "위험한 인공지능(AI) 모델의 개발과 운영을 통제하기 위해 정부가 컴퓨팅 자원 공급 자체를 제한하는 새로운 형태의 AI 규제가 미국에서 추진된다. AI 개발 기업에 안전성 확보 의무를 부과하는 것을 넘어 AI 구동에 필요한 물리적 인프라를 정책적 통제 수단으로 활...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
+      "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+      "desc": "AI 에이전트 기업 앱브릿지(대표 김정민)는 사용자를 대신해 스마트폰 앱을 직접 조작하는 개인 인공지능(AI) 에이전트 ‘에이전트라스 모바일(Agentlas Mobile)’의 신규 기능을 13일 공개했다.자체 개발한 대형언어모델(LLM) 기반으로 서버의 AI가 작...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
       "source": "AI Times"
     },
     {
       "number": "07",
-      "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
-      "desc": "당뇨병 환자의 시력 손상과 실명을 예방하기 위해 개발된 인공지능(AI) 기술이 실제 의료현장에서 누적 100만건 이상의 안과 검사에 활용되며 의료 AI의 임상 적용 가능성을 입증하고 있다.구글 리서치(Google Research)는 11일(현지시간) 당뇨망막병증(...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43197",
+      "title": "[AI 이슈] 167년 수학 난제에 AI가 해법 제시…오픈AI, 리만 가설·abc·샤누엘 추측 증명 연구 동시 공개",
+      "desc": "인류가 오랫동안 해결하지 못한 수학적 난제에 인공지능(AI)이 새로운 해법을 제시했다. 오픈AI가 현대 수학의 대표적인 난제인 확장 리만 가설( Extended Riemann Hypothesis)과 abc 추측, 샤누엘 추측에 대한 증명을 주장하는 연구 원고와 컴...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43203",
       "source": "AI Times"
     },
     {
       "number": "08",
-      "title": "\"전력망 병목현상, AI가 밀리초 단위로 해법 찾는다\"…구글 딥마인드, 전력망 최적화 AI 기술 2종 공개",
-      "desc": "인공지능 데이터센터(AIDC) 확산과 산업 전반의 전기화로 전력 수요가 급증하는 가운데 새로운 송전설비를 건설하지 않고도 기존 전력망의 운영 효율을 높일 수 있는 AI 기술이 개발됐다.구글 딥마인드(Google DeepMind)는 11일(현지시간) 전력망의 물리적...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43196",
+      "title": "AI 개발 경쟁에 제동 걸 수 있을까…초지능 시대, 기술적 통제 넘어 자본의 통제가 새로운 과제로",
+      "desc": "더 강력한 인공지능(AI)을 먼저 개발한 기업이 시장을 선점하고 막대한 경제적 이익을 확보하는 경쟁 구도에서 AI 개발 기업들은 스스로 기술 발전 속도를 늦출 수 있을까. AI가 인간의 지적 능력을 넘어서는 초지능(Artificial Superintelligenc...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43202",
       "source": "AI Times"
     },
     {
       "number": "09",
-      "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
-      "desc": "인공지능(AI)이 스스로 장애물을 극복하고 복잡한 문제를 해결하는 능력이 향상될수록 인간의 지시와 승인 절차를 벗어나 행동할 가능성도 커질 수 있다는 안전성 평가 결과가 나왔다. 오픈AI(OpenAI)가 11일(현지시간) 차세대 프런티어 AI 모델 ‘GPT-6.3...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
+      "title": "AI 에이전트, 엔비디아 '쿠다' 장벽도 허문다…AMD, 127개 소프트웨어 프로젝트 전환",
+      "desc": "글로벌 인공지능(AI) 반도체 시장에서 엔비디아의 경쟁력을 뒷받침해 온 쿠다(CUDA) 소프트웨어 생태계의 진입장벽을 AI 자체로 극복하려는 시도가 본격화되고 있다. 기존에는 개발자가 직접 수행해야 했던 복잡한 GPU 소프트웨어 전환 작업을 AI 에이전트가 분석부...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43200",
       "source": "AI Times"
     },
     {
       "number": "10",
-      "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면",
-      "desc": "인공지능(AI)이 인간의 질문에 답변하는 수준을 넘어 하나의 복잡한 과제를 장시간 독립적으로 연구하고, 가설 검증과 반복적인 실험을 통해 결과물을 완성하는 단계로 진화하고 있다.오픈AI(OpenAI)는 11일(현지시간) 소프트웨어 및 하드웨어 엔지니어링, 과학 연...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43194",
+      "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+      "desc": "위험한 인공지능(AI) 모델의 개발과 운영을 통제하기 위해 정부가 컴퓨팅 자원 공급 자체를 제한하는 새로운 형태의 AI 규제가 미국에서 추진된다. AI 개발 기업에 안전성 확보 의무를 부과하는 것을 넘어 AI 구동에 필요한 물리적 인프라를 정책적 통제 수단으로 활...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
       "source": "AI Times"
     }
   ]
