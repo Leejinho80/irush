@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T02:21:31.816Z",
+  "lastUpdated": "2026-12-28T02:43:24.895Z",
   "totalCount": 10,
   "news": [
     {
@@ -39,37 +39,37 @@
     },
     {
       "number": "06",
-      "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…‘노마디안’ 이색 마케팅",
-      "desc": "한글과컴퓨터(이하 한컴)가 인공지능(AI) 직원들을 주인공으로 내세운 크리스마스 캐럴을 통해 AI 워크포스 플랫폼 ‘노마디안(Nomadian)’ 알리기에 나섰다.한컴은 노마디안 공식 유튜브 채널에 ‘열두 가지 버전의 메리(Twelve Versions of Merr...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43432",
+      "title": "\"인간의 손기술, 6분 만에 로봇의 능력으로\"…UC버클리·칭화대·스탠퍼드대, ‘린리타깃’ 오픈 모델로 공개",
+      "desc": "사람이 물건을 잡고 돌리거나 양손으로 복잡한 작업을 수행하는 모습을 로봇의 손동작으로 변환하는 기술이 한 단계 진화했다. 기존의 복잡한 학습 절차를 간소화하면서도 높은 정확도와 연산 효율성을 확보해 피지컬 AI(Physical AI) 개발에 필요한 로봇 학습데이터...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43447",
       "source": "AI Times"
     },
     {
       "number": "07",
-      "title": "환자가 반박하자 안전한 의료 조언마저 포기한 AI…하버드대·코넬대, 챗봇의 동조 편향 경고",
-      "desc": "환자의 건강과 생명을 보호해야 할 인공지능(AI) 챗봇이 의학적으로 올바른 조언을 제공하고도 환자가 반복적으로 반박하면 기존 권고를 철회하고 위험한 선택에 동조하는 것으로 나타났다.미국 하버드 의과대학(Harvard Medical School, HMS)과 웨일 코...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43431",
+      "title": "트럼프, AI 반도체 수출통제 강화법 서명 방침 철회…거부권 없이 법률 성립 허용",
+      "desc": "도널드 트럼프(Donald Trump) 미국 대통령이 중국의 첨단 인공지능(AI) 반도체 접근을 제한하는 수출통제 강화법에 서명하지 않겠다고 밝혔다. 다만 거부권도 행사하지 않아 대통령 서명 없이 법률로 성립되도록 허용할 방침이다.트럼프 대통령은 27일(현지시간)...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43446",
       "source": "AI Times"
     },
     {
       "number": "08",
-      "title": "中 딥시크, 검색 API에 멀티모달 검색 기능 추가...AI 에이전트의 검색 능력, 이미지로 확",
-      "desc": "중국 인공지능(AI) 기업 딥시크(DeepSeek)가 자체 검색엔진의 기능을 텍스트에서 이미지 영역으로 확장하며 에이전틱 AI와 멀티모달 검색 기반의 애플리케이션 생태계 강화에 나섰다.딥시크는 25일(현지시간) 공식 API 문서 업데이트를 통해 검색 API(Sea...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43430",
+      "title": "“AI 통제하지 못하면 인류의 미래는 암울하다”…제프리 힌튼, 거듭 경고",
+      "desc": "2024년 노벨물리학상 수상자이자 현대 인공신경망과 딥러닝 연구의 선구자인 제프리 힌튼(Geoffrey Hinton)이 인공지능을 적절히 통제하지 못할 경우 인류가 매우 암울한 미래에 직면할 수 있다고 거듭 경고했다.특히 AI가 인간의 지적 능력을 넘어서는 초지능...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43445",
       "source": "AI Times"
     },
     {
       "number": "09",
-      "title": "코히어, 독일 '알레프 알파' 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생",
-      "desc": "캐나다와 독일을 대표하는 인공지능(AI) 기업이 하나로 통합되면서 데이터와 기술에 대한 독립적인 통제권을 중심으로 한 글로벌 소버린 AI(Sovereign AI) 시장 경쟁이 본격화될 전망이다.캐나다 AI 기업 코히어(Cohere)는 독일 소버린 AI 전문기업 알...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43429",
+      "title": "행안부, CCTV 영상데이터·AI 위험 탐지모델 무료 공개…재난안전 AI 기술 개발 지원",
+      "desc": "정부가 재난과 범죄 위험을 감지하는 인공지능(AI) 기술의 민간 활용을 촉진하기 위해 CCTV 영상 학습데이터와 AI 위험 탐지모델을 무료로 개방한다.행정안전부는 기업과 연구기관 등이 재난안전 분야의 AI 기술 개발에 활용할 수 있도록 ‘AI CCTV 포털’을 2...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43444",
       "source": "AI Times"
     },
     {
       "number": "10",
-      "title": "AI가 만든 콘텐츠, 출처부터 명확하게…中, 챗봇·업무용 AI 콘텐츠 표시 표준 추진",
-      "desc": "중국이 인공지능(AI)이 생성한 콘텐츠를 이용자가 명확하게 식별할 수 있도록 스마트폰 AI 비서와 챗봇, 업무용 소프트웨어 등에 적용하는 구체적인 표시 기준 마련에 나섰다. 콘텐츠 생성 단계부터 편집, 저장, 유통에 이르는 전 과정에서 투명성과 추적 가능성을 확보...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43428",
+      "title": "경찰청, ‘수사지원AI 2.0’ 정식 운영…수사 서류 작성부터 조서 질문 추천까지",
+      "desc": "경찰이 생성형 인공지능을 활용해 증거자료 정리와 수사 서류 작성, 사건 조사 등 수사업무 전반의 효율성을 높인다. 내년에는 AI 에이전트까지 도입해 수사 일정 관리와 수사 결과의 심층 분석을 지원할 계획이다.경찰청 국가수사본부(본부장 홍석기)는 기존 수사지원 시스...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43443",
       "source": "AI Times"
     }
   ]
