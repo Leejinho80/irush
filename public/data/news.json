@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T02:43:24.895Z",
+  "lastUpdated": "2026-12-29T04:35:28.374Z",
   "totalCount": 10,
   "news": [
     {
@@ -39,37 +39,37 @@
     },
     {
       "number": "06",
-      "title": "\"인간의 손기술, 6분 만에 로봇의 능력으로\"…UC버클리·칭화대·스탠퍼드대, ‘린리타깃’ 오픈 모델로 공개",
-      "desc": "사람이 물건을 잡고 돌리거나 양손으로 복잡한 작업을 수행하는 모습을 로봇의 손동작으로 변환하는 기술이 한 단계 진화했다. 기존의 복잡한 학습 절차를 간소화하면서도 높은 정확도와 연산 효율성을 확보해 피지컬 AI(Physical AI) 개발에 필요한 로봇 학습데이터...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43447",
+      "title": "알리바바, 국내 개발자 100여 명과 큐웬 기반 AI 해커톤…오픈소스 생태계 확대",
+      "desc": "알리바바 클라우드(Alibaba Cloud)가 국내 개발자들의 인공지능(AI) 서비스 개발 역량 강화와 오픈소스 생태계 활성화를 위해 개최한 ‘빌드 위드 큐웬: 오토래그 해커톤 2026(Build with Qwen: AutoRAG Hackathon 2026)’을 ...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43471",
       "source": "AI Times"
     },
     {
       "number": "07",
-      "title": "트럼프, AI 반도체 수출통제 강화법 서명 방침 철회…거부권 없이 법률 성립 허용",
-      "desc": "도널드 트럼프(Donald Trump) 미국 대통령이 중국의 첨단 인공지능(AI) 반도체 접근을 제한하는 수출통제 강화법에 서명하지 않겠다고 밝혔다. 다만 거부권도 행사하지 않아 대통령 서명 없이 법률로 성립되도록 허용할 방침이다.트럼프 대통령은 27일(현지시간)...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43446",
+      "title": "엔백스, AI 한국어 교육 앱 ‘두말’ 공개…중남미·아시아 시장 공략",
+      "desc": "인공지능(AI) 에듀테크 기업 엔백스(NVEX·대표 조승현)가 글로벌 한국 문화(K-Culture) 학습자를 위한 AI 한국어 교육 앱 ‘두말(DO:MAL)’을 29일 공개하고 해외 시장 진출을 가속한다.두말은 공항 입국부터 대중교통 이용, 음식 주문, 쇼핑 등 ...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43470",
       "source": "AI Times"
     },
     {
       "number": "08",
-      "title": "“AI 통제하지 못하면 인류의 미래는 암울하다”…제프리 힌튼, 거듭 경고",
-      "desc": "2024년 노벨물리학상 수상자이자 현대 인공신경망과 딥러닝 연구의 선구자인 제프리 힌튼(Geoffrey Hinton)이 인공지능을 적절히 통제하지 못할 경우 인류가 매우 암울한 미래에 직면할 수 있다고 거듭 경고했다.특히 AI가 인간의 지적 능력을 넘어서는 초지능...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43445",
+      "title": "인공지능 시대의 기술 봉건주의…AI가 창출한 부는 누구의 것인가?",
+      "desc": "인류의 생산성을 획기적으로 높일 것으로 기대되는 인공지능(AI)이 역설적으로 경제적 권력의 집중과 사회적 불평등을 심화시키는 새로운 수단이 될 수 있다는 우려가 커지고 있다.대형언어모델(LLM)과 데이터, 반도체, 연산 인프라를 소수 글로벌 기술기업이 장악하고, ...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43469",
       "source": "AI Times"
     },
     {
       "number": "09",
-      "title": "행안부, CCTV 영상데이터·AI 위험 탐지모델 무료 공개…재난안전 AI 기술 개발 지원",
-      "desc": "정부가 재난과 범죄 위험을 감지하는 인공지능(AI) 기술의 민간 활용을 촉진하기 위해 CCTV 영상 학습데이터와 AI 위험 탐지모델을 무료로 개방한다.행정안전부는 기업과 연구기관 등이 재난안전 분야의 AI 기술 개발에 활용할 수 있도록 ‘AI CCTV 포털’을 2...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43444",
+      "title": "국내 AI 스타트업, 실리콘밸리서 글로벌 사업화 성과…해외 실증·투자·협력 확대",
+      "desc": "국내 인공지능(AI) 스타트업들이 미국 실리콘밸리를 거점으로 해외 기술 실증 확대와 투자 유치, 글로벌 빅테크와의 사업 협력을 구체화하고 있다. 인공지능산업융합사업단(AICA·단장 곽재도)은 ‘2026년 초격차 스타트업 프로젝트(DIPS)’의 일환으로 추진한 글로...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43468",
       "source": "AI Times"
     },
     {
       "number": "10",
-      "title": "경찰청, ‘수사지원AI 2.0’ 정식 운영…수사 서류 작성부터 조서 질문 추천까지",
-      "desc": "경찰이 생성형 인공지능을 활용해 증거자료 정리와 수사 서류 작성, 사건 조사 등 수사업무 전반의 효율성을 높인다. 내년에는 AI 에이전트까지 도입해 수사 일정 관리와 수사 결과의 심층 분석을 지원할 계획이다.경찰청 국가수사본부(본부장 홍석기)는 기존 수사지원 시스...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43443",
+      "title": "AI 기업의 권력 독점에 반기…우버 창업자 캘러닉, 인공지능 권리장전 제안",
+      "desc": "프런티어 인공지능(AI) 기업들이 기술의 안전성을 명분으로 규제 입법에 적극적으로 나서는 가운데, 정작 AI를 개발하고 공급하는 기업의 권력으로부터 이용자를 보호해야 한다는 주장이 제기됐다.우버(Uber) 공동창업자이자 전 최고경영자(CEO)로 현재, 피지컬 AI...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43467",
       "source": "AI Times"
     }
   ]
