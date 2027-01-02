@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T03:37:44.977Z",
+  "lastUpdated": "2027-01-02T03:12:24.957Z",
   "totalCount": 10,
   "news": [
     {
@@ -39,37 +39,37 @@
     },
     {
       "number": "06",
-      "title": "브레인크루, 25억원 시리즈 A 투자 유치…기업용 AI 에이전트 시장 공략 가속",
-      "desc": "기업용 인공지능(AI) 솔루션 기업 브레인크루(대표 이경록)가 인사이트에퀴티파트너스로부터 25억원 규모의 시리즈 A 투자를 유치했다고 1일 밝혔다. 브레인크루는 금융, 제조, 통신, 에너지, 공공 등 12개 산업에서 50여 개의 AI 에이전트를 구축했으며, SK텔...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43522",
+      "title": "中 주도 오픈 웨이트 AI 시장에 美 스타트업의 도전…'리버AI', 2조6600억 매개변수 모델 공개",
+      "desc": "딥시크(DeepSeek)와 알리바바(Alibaba), 문샷AI(Moonshot AI) 등 중국 기업들이 강세를 보여온 대규모 오픈 웨이트 인공지능(AI) 모델 시장에 미국 스타트업이 도전장을 던졌다.美 AI 스타트업 리버AI(River AI)는 지난달 31일(현지...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43526",
       "source": "AI Times"
     },
     {
       "number": "07",
-      "title": "인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다",
-      "desc": "2027년 새해를 맞아 글로벌 인공지능(AI) 산업의 경쟁 구도가 새로운 국면으로 접어들고 있다. 지난 수년간 AI 기업들이 모델의 지능과 추론 능력, 연산 인프라 확보에 집중했다면, 앞으로는 AI가 무엇을 학습했으며 그 지식은 어디에서 비롯됐는지, 학습에 사용된...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43521",
+      "title": "일론 머스크, “세계 1위로 가는 명확한 길 열렸다”…스페이스X, GPU 22만장으로 단 11일 만에 학습 '그록 5’ 공개",
+      "desc": "스페이스X 슈퍼 인텔리전스(SpaceX Super Intelligence·옛 xAI)가 엔비디아(NVIDIA) 그래픽처리장치(GPU) 22만장을 활용해 단 11일 만에 학습했다고 밝힌 차세대 프런티어 인공지능(AI) 모델 ‘그록 5(Grok 5)’를 공개했다.지난...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43525",
       "source": "AI Times"
     },
     {
       "number": "08",
-      "title": "\"AI 에이전트도 통신 가입자가 된다\"…버라이즌 슐먼 CEO, 인공지능 전용 요금제 구상",
-      "desc": "미국 주요 이동통신 사업자 버라이즌(Verizon)이 인간과 사물인터넷(IoT) 기기를 넘어 인공지능(AI) 에이전트를 새로운 통신 서비스 이용 주체로 확보하는 미래 사업 구상을 제시했다. AI 에이전트 전용 통신요금제와 디지털 신원 인증, 안전한 실행 환경, 보...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43520",
+      "title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전",
+      "desc": "대한민국이 사상 처음으로 연간 수출 1조달러 시대를 열었다. 글로벌 인공지능(AI) 산업의 성장과 데이터센터 투자 확대에 따른 반도체 수요 급증이 한국의 수출 구조를 근본적으로 변화시키며 세계 4위 수출 강국으로의 도약 가능성을 높였다.산업통상부(장관 김정관)가 ...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43524",
       "source": "AI Times"
     },
     {
       "number": "09",
-      "title": "2027년, 인공지능의 발전은 인류에게 무엇을 남길 것인가?",
-      "desc": "2027년 새해, 인류는 스스로 창조한 인공지능(AI)이 인간의 능력을 확장하는 도구를 넘어 사회의 운영 원리와 문명의 방향까지 변화시키는 시대를 맞이하고 있다. 인공지능은 더 이상 하나의 기술이나 산업에 머물지 않는다. 인간의 노동과 지식, 자본과 생산, 국가의...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43519",
+      "title": "인공지능이 핵융합 에너지의 난제 풀었다…MIT, 초전도체 임계전류밀도 최대 15배 높이는 설계법 개발",
+      "desc": "미국 매사추세츠공과대학교(MIT) 연구진이 인공지능(AI)을 활용해 핵융합 발전의 핵심 부품인 고온 초전도 자석의 성능을 향상시킬 수 있는 새로운 소재 설계 기술을 개발했다.연구진은 강화학습(Reinforcement Learning)과 물리학 기반 시뮬레이션을 결...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43523",
       "source": "AI Times"
     },
     {
       "number": "10",
-      "title": "AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개",
-      "desc": "아마존웹서비스(AWS)와 엔비디아(NVIDIA)가 디바이스와 클라우드를 넘나들며 자율적으로 업무를 수행하는 인공지능(AI) 에이전트의 개발부터 배포, 보안, 운영 최적화까지 아우르는 통합 기술 아키텍처를 제시했다.AWS는 기업이 AI 에이전트의 이동성과 확장성을 ...",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43518",
+      "title": "브레인크루, 25억원 시리즈 A 투자 유치…기업용 AI 에이전트 시장 공략 가속",
+      "desc": "기업용 인공지능(AI) 솔루션 기업 브레인크루(대표 이경록)가 인사이트에퀴티파트너스로부터 25억원 규모의 시리즈 A 투자를 유치했다고 1일 밝혔다. 브레인크루는 금융, 제조, 통신, 에너지, 공공 등 12개 산업에서 50여 개의 AI 에이전트를 구축했으며, SK텔...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43522",
       "source": "AI Times"
     }
   ]
